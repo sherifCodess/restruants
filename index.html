@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NICE MEAL Restaurant</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,400&family=DM+Mono:wght@300&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <nav>
+        <div class="logo">NICE M<span>E</span>A<span>L</span></div>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+        </ul>
+        <a href="#reservations" class="btn">Book a Table</a>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="eyebrow">Est. 2017 — Lagos, Nigeria</div>
+            <h1>Where desire<br />meets <em>satisfaction</em></h1>
+            <p>
+                A modern dining experience for those who believe food is an art form.
+            </p>
+            <div class="cta">
+                <a href="#reservations" class="btn">Reserve a Table</a>
+                <a href="#menu" class="cta-ghost">Explore Menu →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section id="about">
+        <div class="about-img">
+            <img src="image/WhatsApp Image 2026-04-03 at 15.58.05.jpeg">
+        </div> -->
+    <div class="about-text">
+        <div class="label">Our Story</div>
+        <h2>Crafted with <em>intention</em></h2>
+        <p>
+            NICE MEAL was born from a simple belief: great food demands great
+            integrity. Our kitchen sources only from local farmers and artisan
+            producers.
+        </p>
+        <p>
+            Chef Synthia Blessing leads our team with two decades of global
+            culinary experience — returning home to create something uniquely
+            ours.
+        </p>
+        <div class="stats ">
+            <div class="stat"><span>12+</span><span>Seasonal menus</span></div>
+            <div class="stat"><span>40</span><span>Seats only</span></div>
+            <div class="stat"><span>100%</span><span>Local sourced</span></div>
+        </div>
+    </div>
+    </section>
+
+    <section id="menu">
+        <div class="label">What We Serve</div>
+        <h2>The <em>Menu</em></h2>
+        <div class="tabs">
+            <button class="tab active" onclick="tab(this, 's')">Starters</button>
+            <button class="tab" onclick="tab(this, 'm')">Mains</button>
+            <button class="tab" onclick="tab(this, 'd')">Desserts</button>
+            <button class="tab" onclick="tab(this, 'dr')">Drinks</button>
+        </div>
+        <div class="panel active" id="s">
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">1st class AMALA</span><span class="dish-price">₦6,500</span>
+                </div>
+                <p>
+                    <strong>1st</strong> class😋 Amala prepared by the AMALA Lecturer
+                </p>
+                <span class="tag">Chef's Pick</span>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Smoked Salmon Crudo</span><span class="dish-price">₦9,800</span>
+                </div>
+                <p>Cold-smoked Atlantic salmon, yuzu dressing, crispy capers</p>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Grilled Suya Skewers</span><span class="dish-price">₦7,200</span>
+                </div>
+                <p>
+                    Spiced wagyu beef, peanut glaze, fermented shito, pickled onions
+                </p>
+                <span class="tag">Signature</span>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Burrata & Roast Beet</span><span class="dish-price">₦8,400</span>
+                </div>
+                <p>Imported burrata, wood-roasted golden beet, aged balsamic</p>
+            </div>
+        </div>
+        <div class="panel" id="m">
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Dry-Aged Rib Eye</span><span class="dish-price">₦32,000</span>
+                </div>
+                <p>28-day dry-aged, nice meal-kissed, bone marrow butter, smoked jus</p>
+                <span class="tag">Signature</span>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Sea Bass en Papillote</span><span class="dish-price">₦24,500</span>
+                </div>
+                <p>Whole sea bass, preserved lemon, fennel, saffron broth</p>
+                <span class="tag">Chef's Pick</span>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Lamb Rack Berbere</span><span class="dish-price">₦28,000</span>
+                </div>
+                <p>
+                    Berbere-marinated lamb, black garlic purée, roasted root vegetables
+                </p>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Wild Mushroom Risotto</span><span class="dish-price">₦18,000</span>
+                </div>
+                <p>Foraged mushrooms, aged parmesan, truffle oil, crispy shallots</p>
+                <span class="tag">Vegetarian</span>
+            </div>
+        </div>
+        <div class="panel" id="d">
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Burnt Honey Panna Cotta</span><span class="dish-price">₦7,500</span>
+                </div>
+                <p>Silken vanilla cream, caramelised honey, candied almonds</p>
+                <span class="tag">Chef's Pick</span>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Dark Chocolate Fondant</span><span class="dish-price">₦8,200</span>
+                </div>
+                <p>Valrhona 72% chocolate, salted caramel core, smoked ice cream</p>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Spiced Mango Tart</span><span class="dish-price">₦6,800</span>
+                </div>
+                <p>Alphonso mango curd, cardamom pastry, coconut chantilly</p>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Cheese Platter</span><span class="dish-price">₦12,000</span>
+                </div>
+                <p>Artisan cheeses, honeycomb, fig jam, sourdough crisps</p>
+            </div>
+        </div>
+        <div class="panel" id="dr">
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Ember Old Fashioned</span><span class="dish-price">₦9,500</span>
+                </div>
+                <p>Smoked bourbon, house-made bitters, charred orange peel</p>
+                <span class="tag">Signature</span>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Hibiscus Spritz</span><span class="dish-price">₦7,800</span>
+                </div>
+                <p>Dried hibiscus, elderflower cordial, sparkling wine, fresh mint</p>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Tamarind Sour</span><span class="dish-price">₦8,500</span>
+                </div>
+                <p>Tamarind concentrate, whiskey, egg white, spiced rim</p>
+            </div>
+            <div class="dish">
+                <div class="dish-top">
+                    <span class="dish-name">Zero-Proof Garden</span><span class="dish-price">₦4,500</span>
+                </div>
+                <p>Cold-pressed cucumber, ginger, yuzu, sparkling water</p>
+                <span class="tag">Non-Alcoholic</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="label">Atmosphere</div>
+        <h2>A feast for the <em>eyes</em></h2>
+        <div class="grid-container">
+            <div class="cell">
+                <img class="hero-image1"
+                    src="image/new-clean-luxury-restaurant-european-style-amara-dolce-vita-luxury-hotel-resort-tekirova-kemer-turkey.jpg" />
+            </div>
+            <!-- <div class="cell"> kitchen
+                <img class="hero-image2"
+                    src="image/diverse-team-chefs-making-meal-preparations-with-ingredients-cooking-delicious-gourmet-dish-restaurant-kitchen-people-uniform-working-as-cooks-preparing-gastronomy-food-recipe.jpg">
+            </div> -->
+            <!-- <div class="cell">Bar
+
+            </div>
+            <div class="cell">Details</div>
+            <div class="cell">Chef</div>
+        </div> -->
+    </section>
+
+    <section id="reservations">
+        <div>
+            <div class="label">Book a Table</div>
+            <h2>Join us for an <em>unforgettable</em> evening</h2>
+            <p style="color: var(--muted); font-size: 17px; line-height: 1.8">
+                We accommodate intimate dinners and private events. Reservations
+                strongly recommended.
+            </p>
+            <ul class="res-info">
+                <li><span>Hours</span><span>Tue-Sun · 6:00 PM - 11:00 PM</span></li>
+                <li>
+                    <span>Location</span><span>Candos Road, Baruwa, Ipaja, Lagos</span>
+                </li>
+                <li><span>Phone</span><span>+234 901 234 5678</span></li>
+                <li><span>Email</span><span>hello@nicemeal-lagos.com</span></li>
+            </ul>
+        </div>
+        <form onsubmit="return false;">
+            <div class="row">
+                <div class="field">
+                    <label>First Name</label><input type="text" placeholder="Amara" />
+                </div>
+                <div class="field">
+                    <label>Last Name</label><input type="text" placeholder="Osei" />
+                </div>
+            </div>
+            <div class="field">
+                <label>Email</label><input type="email" placeholder="you@example.com" />
+            </div>
+            <div class="row">
+                <div class="field"><label>Date</label><input type="date" /></div>
+                <div class="field">
+                    <label>Time</label>
+                    <select>
+                        <option value="">Select time</option>
+                        <option>6:00 PM</option>
+                        <option>7:00 PM</option>
+                        <option>8:00 PM</option>
+                        <option>9:00 PM</option>
+                        <option>10:00 PM</option>
+                    </select>
+                </div>
+            </div>
+            <div class="field">
+                <label>Party Size</label>
+                <select>
+                    <option value="">Number of guests</option>
+                    <option>1-2 guests</option>
+                    <option>3-4 guests</option>
+                    <option>5-6 guests</option>
+                    <option>Private event (10+)</option>
+                </select>
+            </div>
+            <div class="field">
+                <label>Special Requests</label><textarea
+                    placeholder="Dietary needs, occasions, seating preferences…"></textarea>
+            </div>
+            <button type="submit">Request Reservation</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-logo">NICE ME<span>A</span>L</div>
+        <p>© 2025 NICE MEAL Restaurant · Baruwa,Ipaja, Lagos</p>
+        <div class="socials">
+            <a href="#">whatsApp</a>
+            <a href="#">Twitter</a>
+            NOTE!! THIS is created for learning and NOT NICE MEAL official website
+        </div>
+
+
+    </footer>
+    <script src="script/index.js"></script>
+</body>
+
+</html>
