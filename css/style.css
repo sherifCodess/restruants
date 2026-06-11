@@ -533,9 +533,9 @@ footer p {
     color: var(--gold)
 }
 
-/* ─── RESPONSIVE BREAKPOINTS ──────────────────────────────────────────────── */
 
-/* Large screens (1200px+) — already handled by base styles, just add breathing room */
+
+/* Large screens (1200px+) — */
 @media (min-width: 1200px) {
     nav {
         padding: 28px 80px
